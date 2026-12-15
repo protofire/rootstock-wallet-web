@@ -7,6 +7,8 @@ export const COOKIE_LINK =
   'https://raw.githubusercontent.com/protofire/safe-legal/refs/heads/main/cookie.md'
 
 export const PROTOFIRE_SUPPORT_LINK = 'https://safe-support.protofire.io'
+export const LEGACY_SAFE_SUPPORT_FORM_LINK =
+  'https://docs.google.com/forms/d/1O2WEkwAsdCGZBJzToj15ep2ZXF3-fowTJ_xx64QLpq8'
 
 export const IMPRINT_LINK =
   process.env.NEXT_PUBLIC_IMPRINT_LINK ||

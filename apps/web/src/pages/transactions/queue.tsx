@@ -11,6 +11,7 @@ import { usePendingTxsQueue, useShowUnsignedQueue } from '@/hooks/usePendingTxs'
 import { RecoveryFeature } from '@/features/recovery'
 import { useLoadFeature } from '@/features/__core__'
 import { BRAND_NAME } from '@/config/constants'
+import LegacySafeWarning from '@/components/common/LegacySafeWarning'
 import {
   useIsHypernativeEligible,
   useIsHypernativeQueueScanFeature,
@@ -49,6 +50,8 @@ const Queue: NextPage = () => {
 
         <main>
           <Box mb={4}>
+            <LegacySafeWarning dismissable />
+
             {hnLoading && (
               <Box mb={3}>
                 <Skeleton variant="rounded" height={30} />

@@ -41,6 +41,7 @@ import {
   HypernativeFeature,
 } from '@/features/hypernative'
 import { useLoadFeature } from '@/features/__core__'
+import LegacySafeWarning from '@/components/common/LegacySafeWarning'
 import { EurcvBoostBanner, eurcvBoostBannerID } from '@/components/dashboard/NewsCarousel/banners/EurcvBoostBanner'
 
 const RecoveryHeader = dynamic(() => import('@/features/recovery/components/RecoveryHeader'))
@@ -88,6 +89,8 @@ const Dashboard = (): ReactElement => {
 
   return (
     <>
+      <LegacySafeWarning dismissable />
+
       <div className={css.dashboardGrid}>
         <div className={css.leftCol}>
           <Overview />
