@@ -15,6 +15,7 @@ import CsvTxExportButton from '@/components/transactions/CsvTxExportButton'
 import { useHasFeature } from '@/hooks/useChains'
 import { FEATURES } from '@safe-global/utils/utils/chains'
 import { useBannerVisibility, BannerType, HnBannerForHistory } from '@/features/hypernative'
+import LegacySafeWarning from '@/components/common/LegacySafeWarning'
 
 const History: NextPage = () => {
   const [filter] = useTxFilter()
@@ -90,6 +91,8 @@ const History: NextPage = () => {
         </Popover>
 
         <Box mb={4}>
+          <LegacySafeWarning />
+
           {hnLoading && (
             <Box mb={3}>
               <Skeleton variant="rounded" height={30} />
